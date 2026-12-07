@@ -2,9 +2,7 @@
 
 An interactive **Tableau** dashboard designed to analyze urban traffic volume, vehicle composition, congestion severity, weather impacts, and road safety across major Indian metropolitan cities.
 
-![Bharat Traffic IQ Dashboard](assets/dashboard_preview.png)
-
-> 🔗 **[View Interactive Dashboard on Tableau Public](YOUR_TABLEAU_PUBLIC_LINK_HERE)** *(Replace with your link once published)*
+> 🔗 **[View Interactive Dashboard on Tableau Public](https://lnkd.in/dE_wcku9)**
 
 ---
 
